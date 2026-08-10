@@ -1,7 +1,6 @@
 /**
  * HN Sidekick — service worker (MV3)
  * Opens the side panel when the toolbar icon is clicked.
- * Lookup / rendering logic comes later (GO-MVP scaffold only).
  */
 
 chrome.runtime.onInstalled.addListener(() => {

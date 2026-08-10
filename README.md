@@ -6,7 +6,8 @@ App School GO-MVP · local: `/data/vibe-coding/hn-sidekick` · remote: https://g
 
 ## Status
 
-Scaffold only (MV3). Toolbar icon opens the side panel and shows the active tab URL. HN lookup / top comments = next step.
+**Phase 1:** Active tab URL → Algolia HN lookup → side panel shows title + top ~5 comments.  
+Funnel: [`docs/FUNNEL.md`](docs/FUNNEL.md).
 
 ## Load unpacked (Chrome)
 
@@ -34,6 +35,10 @@ cd /data/vibe-coding/hn-sidekick
 
 ## MVP goal (from App School)
 
-- Resolve current page URL → HN item (Algolia)
-- Side panel: title + top ~5 comments
-- First metric: real use by ~10 people (not install count)
+- Resolve current page URL → HN item (Algolia) ✅ Phase 1
+- Side panel: title + top ~5 comments ✅ Phase 1
+- First metric: real use by ~10 people (not install count) — see funnel checklist
+
+```bash
+node scripts/selfcheck.mjs
+```
