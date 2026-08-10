@@ -44,28 +44,35 @@ Privacy: the extension reads the active tab URL only to query HN/Algolia. No acc
 
 **Category:** News (or Productivity)  
 **Language:** English  
-**Screenshots:** `docs/cws-screenshot-1280x800.png` (also `docs/demo.png`)  
-**Store icon:** `icons/icon128.png`  
+**Screenshots:** `docs/cws-screenshot-1280x800.jpg` (also `.png` / `docs/demo.png`)  
+**Store icon (128×128):** `docs/cws-store-icon-128.png` (Desktop copy: `~/Desktop/hn-sidekick-cws-icon128.png`)  
 **Official URL / homepage:** `https://github.com/parentingnow-support/hn-sidekick`  
+**Support URL:** `https://github.com/parentingnow-support/hn-sidekick/issues`  
 **Privacy policy URL:** `https://github.com/parentingnow-support/hn-sidekick/blob/main/docs/privacy.md`
 
-## Privacy (dashboard)
+## Privacy (dashboard) — filled
 
-- **Single purpose:** Show HN discussion for the active page URL in a side panel.
-- **Host permissions:** `news.ycombinator.com`, `hn.algolia.com` — fetch story/comment data only.
-- **tabs:** read active tab URL for lookup.
-- **storage:** reserved; unused for personal data in Phase 1.
-- **No** remote code, **no** user data collection for ads/resale.
-- Justification: URL is sent to Algolia HN Search / Items API to resolve the thread. Full text: [`docs/privacy.md`](privacy.md).
+- **Single purpose:** Show the Hacker News discussion for the active tab URL in Chrome’s side panel (story title, points, and top-level comments).
+- **sidePanel:** Displays the HN story and top comments in Chrome’s side panel next to the page the user is reading.
+- **tabs:** Reads the active tab URL only to look up the matching HN discussion via the public Algolia HN API.
+- **storage:** Reserved for future local preferences on the device. Phase 1 does not sync personal profiles to a server.
+- **Host permissions:** Fetches HN story/comment data only from `hn.algolia.com` and `news.ycombinator.com` for the looked-up URL. No other hosts.
+- **Remote code:** No.
+- **Data disclosure:** Web history (active tab URL for lookup). Certifications checked (no sale / purpose-limited / no credit use).
 
 ## Submit checklist (dashboard)
 
 1. Pay $5 developer fee if first time  
 2. **New item** → Upload zip  
-3. Fill Store listing (name, short, detailed, screenshot, icon)  
+3. Fill Store listing (name, short, detailed, screenshot, **store icon**)  
 4. Privacy practices + policy URL  
 5. Distribution: Public  
 6. **Submit for review**
+
+### Submitted
+
+**상태: 검토 대기 중** (draft pending review). Item ID `pchnngacgmijdologgbhbofnphdigplb`, publisher burots.  
+When approved, paste the CWS URL into README + Show HN.
 
 ## After submit
 
