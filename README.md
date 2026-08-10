@@ -53,6 +53,6 @@ node scripts/test_phase1.mjs
 ```
 
 Public repo: [parentingnow-support/hn-sidekick](https://github.com/parentingnow-support/hn-sidekick)  
-Tip: [GitHub Sponsors](https://github.com/sponsors/parentingnow-support) (~$5)
+Tip: [Gumroad ~$5](https://parentingnow.gumroad.com/l/tip)
 
 **Metric:** ~10 people who actually used it on a real page — not install count.

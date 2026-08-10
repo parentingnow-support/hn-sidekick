@@ -90,7 +90,7 @@ Rough ladder for a **small niche extension** (not Notion/ChatGPT):
 
 ## Later: Pro (after ~10 real users)
 
-**지금은 후원만** — [GitHub Sponsors](https://github.com/sponsors/parentingnow-support) (`parentingnow-support`, repo `.github/FUNDING.yml`). Pro는 가설 — 구현·스토어 유료화 아직 안 함.
+**지금은 후원만** — [Gumroad tip $5](https://parentingnow.gumroad.com/l/tip) (`.github/FUNDING.yml`). KR 계좌 정산. BMC/GitHub Sponsors(Stripe)는 한국 불가. Pro는 가설.
 
 | | Choice |
 |--|--------|
@@ -104,14 +104,11 @@ Rough ladder for a **small niche extension** (not Notion/ChatGPT):
 Want more than 5 comments? Unlock top 20 — $9 one-time
 ```
 
-**Donation copy (sooner, optional):**
+**Donation copy (sooner):**
 ```
-Useful? Sponsor on GitHub — ~$5
-https://github.com/sponsors/parentingnow-support
+Useful? Tip on Gumroad — ~$5
+https://parentingnow.gumroad.com/l/tip
 ```
-
-가입(세금/Stripe)은 `parentingnow-support` 계정으로  
-https://github.com/sponsors/signup 한 번 완료해야 tip 링크가 살아남.
 
 ## Out of scope (now)
 
