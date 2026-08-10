@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HN Sidekick</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <header>
+      <h1>HN Sidekick</h1>
+      <p class="sub">Hacker News discussion for this page</p>
+    </header>
+
+    <section id="status" class="card">
+      <p class="muted">Scaffold only — lookup not wired yet.</p>
+      <p id="pageUrl" class="mono"></p>
+    </section>
+
+    <section id="thread" class="card hidden">
+      <h2 id="threadTitle"></h2>
+      <ol id="comments"></ol>
+    </section>
+
+    <script type="module" src="sidepanel.js"></script>
+  </body>
+</html>

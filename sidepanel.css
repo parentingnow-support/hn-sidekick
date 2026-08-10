@@ -1,0 +1,63 @@
+:root {
+  --bg: #f6f6ef;
+  --ink: #1a1a1a;
+  --muted: #6b6b6b;
+  --accent: #ff6600;
+  --card: #ffffff;
+  --line: #e0e0d8;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 12px;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--accent);
+}
+
+.sub {
+  margin: 2px 0 12px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.muted {
+  color: var(--muted);
+  margin: 0 0 6px;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.75rem;
+  word-break: break-all;
+  margin: 0;
+}
+
+.hidden {
+  display: none;
+}
+
+#comments {
+  padding-left: 1.1rem;
+  margin: 0;
+}
