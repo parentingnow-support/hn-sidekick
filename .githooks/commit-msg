@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Drop Cursor co-author trailers so they never land in history / GitHub contributors.
+set -euo pipefail
+tmp="$(mktemp)"
+# Keep all lines except Cursor/cursoragent co-author trailers
+if command -v rg >/dev/null 2>&1; then
+  rg -v 'Co-authored-by:[[:space:]]*Cursor|cursoragent@cursor\.com' "$1" >"$tmp" || true
+else
+  grep -Ev 'Co-authored-by:[[:space:]]*Cursor|cursoragent@cursor\.com' "$1" >"$tmp" || true
+fi
+mv "$tmp" "$1"
