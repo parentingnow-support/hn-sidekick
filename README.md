@@ -52,6 +52,7 @@ node scripts/selfcheck.mjs
 node scripts/test_phase1.mjs
 ```
 
-Public repo: [parentingnow-support/hn-sidekick](https://github.com/parentingnow-support/hn-sidekick). Tip via GitHub Sponsors when enabled.
+Public repo: [parentingnow-support/hn-sidekick](https://github.com/parentingnow-support/hn-sidekick)  
+Tip: [GitHub Sponsors](https://github.com/sponsors/parentingnow-support) (~$5)
 
 **Metric:** ~10 people who actually used it on a real page — not install count.

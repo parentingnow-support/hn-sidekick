@@ -90,7 +90,7 @@ Rough ladder for a **small niche extension** (not Notion/ChatGPT):
 
 ## Later: Pro (after ~10 real users)
 
-**지금은 후원만.** Pro는 가설 — 구현·스토어 유료화 아직 안 함.
+**지금은 후원만** — [GitHub Sponsors](https://github.com/sponsors/parentingnow-support) (`parentingnow-support`, repo `.github/FUNDING.yml`). Pro는 가설 — 구현·스토어 유료화 아직 안 함.
 
 | | Choice |
 |--|--------|
@@ -106,8 +106,12 @@ Want more than 5 comments? Unlock top 20 — $9 one-time
 
 **Donation copy (sooner, optional):**
 ```
-Useful? Buy me a coffee — $5
+Useful? Sponsor on GitHub — ~$5
+https://github.com/sponsors/parentingnow-support
 ```
+
+가입(세금/Stripe)은 `parentingnow-support` 계정으로  
+https://github.com/sponsors/signup 한 번 완료해야 tip 링크가 살아남.
 
 ## Out of scope (now)
 
