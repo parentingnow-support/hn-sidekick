@@ -1,19 +1,39 @@
 # HN Sidekick
 
-Chrome **side panel** extension: while you read a page, see its [Hacker News](https://news.ycombinator.com) discussion beside it.
+Chrome **side panel**: while you read a page, see its [Hacker News](https://news.ycombinator.com) discussion beside it — no Tampermonkey.
 
-App School GO-MVP · local: `/data/vibe-coding/hn-sidekick` · remote: https://github.com/codingwalks/hn-sidekick
+![Demo: HN thread in the side panel](docs/demo.png)
 
-## Status
+**Phase 1:** active tab URL → Algolia HN lookup → title + top ~5 comments.  
+Funnel / Show HN draft: [`docs/FUNNEL.md`](docs/FUNNEL.md) · CWS: [`docs/CWS.md`](docs/CWS.md) · Privacy: [`docs/privacy.md`](docs/privacy.md)
 
-**Phase 1:** Active tab URL → Algolia HN lookup → side panel shows title + top ~5 comments.  
-Funnel: [`docs/FUNNEL.md`](docs/FUNNEL.md).
+## Try in ~30 seconds
 
-## Load unpacked (Chrome)
+1. Clone this repo (or [download ZIP](https://github.com/parentingnow-support/hn-sidekick/archive/refs/heads/main.zip) and unzip).
+2. Open `chrome://extensions` → enable **Developer mode**.
+3. **Load unpacked** → select this folder (the one with `manifest.json`).
+4. Open [example.com](https://example.com) (or any HN-discussed article).
+5. Click the **HN Sidekick** toolbar icon → side panel shows the thread + top comments.
 
-1. Open `chrome://extensions`
-2. Enable **Developer mode**
-3. **Load unpacked** → this repo root (folder with `manifest.json`)
+Also works on `https://news.ycombinator.com/item?id=…` pages.
+
+```bash
+git clone https://github.com/parentingnow-support/hn-sidekick.git
+cd hn-sidekick
+# then Load unpacked → this directory
+```
+
+Optional check (no Chrome): `node scripts/selfcheck.mjs`
+
+## What you get
+
+- Best-matching HN story for the current URL  
+- Points, comment count, link to the thread  
+- Top 5 top-level comments (plain text)
+
+## Not yet
+
+Nested replies · multi-match picker · Chrome Web Store listing (in progress) · Pro / donation CTA
 
 ## Layout
 
@@ -22,23 +42,16 @@ Funnel: [`docs/FUNNEL.md`](docs/FUNNEL.md).
 | `manifest.json` | MV3 + `sidePanel` |
 | `background.js` | Open panel on action click |
 | `sidepanel.html` / `.css` / `.js` | Panel UI |
+| `src/hn.js` | Algolia lookup helpers |
 | `icons/` | Toolbar icons |
 
-## Auth / push
-
-Use host `VIBE_CODING_GH_TOKEN` (assist-bot `.env`). Do not commit tokens.
-
-```bash
-cd /data/vibe-coding/hn-sidekick
-# develop, then commit/push when ready
-```
-
-## MVP goal (from App School)
-
-- Resolve current page URL → HN item (Algolia) ✅ Phase 1
-- Side panel: title + top ~5 comments ✅ Phase 1
-- First metric: real use by ~10 people (not install count) — see funnel checklist
+## Develop
 
 ```bash
 node scripts/selfcheck.mjs
+node scripts/test_phase1.mjs
 ```
+
+Public repo: [parentingnow-support/hn-sidekick](https://github.com/parentingnow-support/hn-sidekick). Tip via GitHub Sponsors when enabled.
+
+**Metric:** ~10 people who actually used it on a real page — not install count.
