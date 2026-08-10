@@ -1,5 +1,7 @@
 # HN Sidekick
 
+[![Tip on Gumroad · ~$5](docs/gumroad-tip-banner.png)](https://parentingnow.gumroad.com/l/tip)
+
 Chrome **side panel**: while you read a page, see its [Hacker News](https://news.ycombinator.com) discussion beside it — no Tampermonkey.
 
 ![Demo: HN thread in the side panel](docs/demo.png)
@@ -52,7 +54,6 @@ node scripts/selfcheck.mjs
 node scripts/test_phase1.mjs
 ```
 
-Public repo: [parentingnow-support/hn-sidekick](https://github.com/parentingnow-support/hn-sidekick)  
-Tip: [Gumroad ~$5](https://parentingnow.gumroad.com/l/tip)
+Public repo: [parentingnow-support/hn-sidekick](https://github.com/parentingnow-support/hn-sidekick)
 
 **Metric:** ~10 people who actually used it on a real page — not install count.
