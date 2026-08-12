@@ -1,6 +1,6 @@
 # Privacy — HN Sidekick
 
-**Last updated:** 2026-08-10
+**Last updated:** 2026-08-12
 
 HN Sidekick is a Chrome extension that shows the Hacker News discussion for the page you are reading.
 
@@ -15,7 +15,7 @@ HN Sidekick is a Chrome extension that shows the Hacker News discussion for the 
 - No analytics or advertising SDKs  
 - No selling or renting personal data  
 - No collecting browsing history beyond the URL needed for the current lookup  
-- `storage` permission is reserved for future local preferences; Phase 1 does not sync personal profiles to a server  
+- No `storage` permission — nothing is saved on device beyond the current lookup  
 
 ## Data leaving your device
 

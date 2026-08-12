@@ -55,7 +55,6 @@ Privacy: the extension reads the active tab URL only to query HN/Algolia. No acc
 - **Single purpose:** Show the Hacker News discussion for the active tab URL in Chrome’s side panel (story title, points, and top-level comments).
 - **sidePanel:** Displays the HN story and top comments in Chrome’s side panel next to the page the user is reading.
 - **tabs:** Reads the active tab URL only to look up the matching HN discussion via the public Algolia HN API.
-- **storage:** Reserved for future local preferences on the device. Phase 1 does not sync personal profiles to a server.
 - **Host permissions:** Fetches HN story/comment data only from `hn.algolia.com` and `news.ycombinator.com` for the looked-up URL. No other hosts.
 - **Remote code:** No.
 - **Data disclosure:** Web history (active tab URL for lookup). Certifications checked (no sale / purpose-limited / no credit use).
@@ -71,7 +70,10 @@ Privacy: the extension reads the active tab URL only to query HN/Algolia. No acc
 
 ### Submitted
 
-**상태: 검토 대기 중** (draft pending review). Item ID `pchnngacgmijdologgbhbofnphdigplb`, publisher burots.  
+Item ID `pchnngacgmijdologgbhbofnphdigplb`, publisher burots.
+
+**2026-08-12:** rejected — unused `storage` (Purple Potassium). Removed from `manifest.json`; bump to `0.2.1` and resubmit. Do not appeal.
+
 When approved, paste the CWS URL into README + Show HN.
 
 ## After submit

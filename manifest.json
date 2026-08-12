@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
   "name": "HN Sidekick",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "See the Hacker News discussion for the page you are reading — in a Chrome side panel.",
-  "permissions": ["sidePanel", "tabs", "storage"],
+  "permissions": ["sidePanel", "tabs"],
   "host_permissions": [
     "https://news.ycombinator.com/*",
     "https://hn.algolia.com/*"
