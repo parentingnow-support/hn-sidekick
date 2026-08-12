@@ -7,7 +7,7 @@ HN Sidekick is a Chrome extension that shows the Hacker News discussion for the 
 ## What we access
 
 - **Active tab URL** — used only to look up a matching HN story.
-- **Network** — requests to `https://hn.algolia.com/` (HN Search / Items API) and links you open on `https://news.ycombinator.com/`.
+- **Network** — requests only to `https://hn.algolia.com/` (public HN Search / Items API). Links to `news.ycombinator.com` open in a normal browser tab when you click them.
 
 ## What we do not do
 
@@ -15,7 +15,7 @@ HN Sidekick is a Chrome extension that shows the Hacker News discussion for the 
 - No analytics or advertising SDKs  
 - No selling or renting personal data  
 - No collecting browsing history beyond the URL needed for the current lookup  
-- No `storage` permission — nothing is saved on device beyond the current lookup  
+- No saving the page URL or comments on disk  
 
 ## Data leaving your device
 

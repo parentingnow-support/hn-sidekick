@@ -50,14 +50,19 @@ Privacy: the extension reads the active tab URL only to query HN/Algolia. No acc
 **Support URL:** `https://github.com/parentingnow-support/hn-sidekick/issues`  
 **Privacy policy URL:** `https://github.com/parentingnow-support/hn-sidekick/blob/main/docs/privacy.md`
 
-## Privacy (dashboard) — filled
+## Privacy (dashboard) — paste this
+
+After uploading `0.2.1`, **storage must not appear**. If it still has a justification box, the old zip is loaded.
 
 - **Single purpose:** Show the Hacker News discussion for the active tab URL in Chrome’s side panel (story title, points, and top-level comments).
 - **sidePanel:** Displays the HN story and top comments in Chrome’s side panel next to the page the user is reading.
 - **tabs:** Reads the active tab URL only to look up the matching HN discussion via the public Algolia HN API.
-- **Host permissions:** Fetches HN story/comment data only from `hn.algolia.com` and `news.ycombinator.com` for the looked-up URL. No other hosts.
+- **Host permissions (`hn.algolia.com` only):** Fetches HN story and comment data only from hn.algolia.com (public HN Search/Items API) for the active tab URL. No other hosts.
 - **Remote code:** No.
-- **Data disclosure:** Web history (active tab URL for lookup). Certifications checked (no sale / purpose-limited / no credit use).
+- **Privacy policy URL:** `https://github.com/parentingnow-support/hn-sidekick/blob/main/docs/privacy.md`
+- **Data disclosure:** Web history (active tab URL sent to Algolia for lookup). Certifications: no sale / purpose-limited / no credit use.
+
+Do **not** mention future features. Do **not** justify `news.ycombinator.com` — it is not requested.
 
 ## Submit checklist (dashboard)
 
@@ -72,7 +77,7 @@ Privacy: the extension reads the active tab URL only to query HN/Algolia. No acc
 
 Item ID `pchnngacgmijdologgbhbofnphdigplb`, publisher burots.
 
-**2026-08-12:** rejected — unused `storage` (Purple Potassium). Removed from `manifest.json`; bump to `0.2.1` and resubmit. Do not appeal.
+**2026-08-12:** rejected — unused `storage` (Purple Potassium). Removed `storage` and unused `news.ycombinator.com` host permission; bump to `0.2.1` and resubmit. Do not appeal.
 
 When approved, paste the CWS URL into README + Show HN.
 
